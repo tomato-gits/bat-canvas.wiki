@@ -15,3 +15,5 @@ For the initial setup, I am going to select a small set of scripts that are repr
 - update the configuration of an external tool matching a given launch URL to open in a new tab
 - verify that the results of a certain API call always return data in the same format, or identify instances where this is not the case
 - generate a list of courses that have external tool installs matching a given launch url's
+
+I had done a little project setup in this repo months ago, and I'll leave the parts that aren't directly related to the cli app, such as the pyproject.toml and .gitignore files.  The rest of the config setup I'll wipe and start fresh. 
